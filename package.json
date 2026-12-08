@@ -1,0 +1,17 @@
+{
+  "name": "blackout-grid-luna",
+  "version": "1.0.0",
+  "description": "Blackout Grid: Luna - 2D RPG for Android",
+  "private": true,
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
