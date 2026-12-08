@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "broken_bottle_drain",
+      "sceneId": "ruelle",
+      "name": "Bouteille cassée près de l'égout",
+      "category": "environment",
+      "description": "Verre brisé près d'une bouche d'égout humide ; reflète la pluie et trahit un passage récent."
+    },
+    {
+      "id": "small_intact_bottle",
+      "sceneId": "ruelle",
+      "name": "Petite bouteille intacte",
+      "category": "object",
+      "description": "Une petite bouteille laissée sur une marche basse, intacte malgré le froid."
+    },
+    {
+      "id": "torn_poster",
+      "sceneId": "ruelle",
+      "name": "Affiche déchirée",
+      "category": "clue",
+      "description": "Papier détrempé et arraché collé sur la pierre humide."
+    }
+  ]
+}
