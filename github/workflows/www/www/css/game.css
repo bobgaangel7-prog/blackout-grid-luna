@@ -1,0 +1,262 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #090b0e;
+  color: #e6e9ef;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+#game-shell {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+}
+
+#hud-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 14px;
+  background: linear-gradient(180deg, #11161d 0%, #0b0e13 100%);
+  border-bottom: 1px solid #232b36;
+  z-index: 20;
+}
+
+#scene-badge {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #8fa3bf;
+  text-transform: uppercase;
+}
+
+#scene-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f3f5f8;
+}
+
+.hud-stats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background: #141a22;
+  border: 1px solid #25303d;
+  border-radius: 6px;
+  padding: 4px 8px;
+  text-align: center;
+  min-width: 64px;
+}
+
+.stat span {
+  display: block;
+  font-size: 9px;
+  color: #8494a8;
+  letter-spacing: 0.8px;
+}
+
+.stat strong {
+  font-size: 13px;
+  color: #e2e8f0;
+}
+
+.hud-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-pill, .btn-primary {
+  background: #1a222d;
+  color: #eef2f7;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #273445;
+  border-color: #4b617d;
+}
+
+.btn-pill:active, .btn-primary:active {
+  transform: scale(0.97);
+}
+
+#stage {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+}
+
+.view {
+  display: none;
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+.view.active {
+  display: flex;
+  flex-direction: column;
+}
+
+#scene-canvas-wrapper {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  background: #07090c;
+  overflow: hidden;
+}
+
+#scene-canvas, #action-canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#hotspots-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: rgba(15, 21, 29, 0.85);
+  border: 1px solid rgba(165, 189, 219, 0.55);
+  color: #f1f5f9;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.65);
+}
+
+#dialogue-panel {
+  background: rgba(11, 14, 19, 0.96);
+  border-top: 1px solid #26303d;
+  padding: 12px 16px;
+  min-height: 128px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+#speaker-name {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #93c5fd;
+  text-transform: uppercase;
+}
+
+#dialogue-text {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #e2e8f0;
+}
+
+#scene-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#choices-box {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#action-banner {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(10, 13, 18, 0.82);
+  border: 1px solid #293545;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+#touch-controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#joystick-zone {
+  position: absolute;
+  left: 24px;
+  bottom: 24px;
+  width: 120px;
+  height: 120px;
+  pointer-events: auto;
+}
+
+#joystick-base {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  position: relative;
+}
+
+#joystick-stick {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(203, 213, 225, 0.72);
+  position: absolute;
+  top: 34px;
+  left: 34px;
+}
+
+#combat-buttons {
+  position: absolute;
+  right: 22px;
+  bottom: 22px;
+  display: grid;
+  grid-template-columns: repeat(2, 68px);
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.act-btn {
+  height: 58px;
+  border-radius: 14px;
+  background: rgba(23, 30, 40, 0.85);
+  border: 1px solid rgba(148, 163, 184, 0.45);
+  color: #f8fafc;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.act-btn.blade {
+  background: rgba(65, 20, 26, 0.88);
+  border-color: rgba(248, 113, 113, 0.6);
+}
