@@ -1,0 +1,12 @@
+{
+  "appId": "com.angel.blackoutgridluna",
+  "appName": "Blackout Grid Luna",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
