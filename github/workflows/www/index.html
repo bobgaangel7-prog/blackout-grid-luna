@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Blackout Grid : Luna</title>
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud-top">
+      <div class="hud-left">
+        <span id="scene-badge">ACTE I — SCÈNE 1</span>
+        <h1 id="scene-title">La Ruelle</h1>
+      </div>
+      <div class="hud-stats">
+        <div class="stat"><span>ÂGE</span><strong id="stat-age">Nourrisson</strong></div>
+        <div class="stat"><span>PRÉCISION</span><strong id="stat-precision">10</strong></div>
+        <div class="stat"><span>SANG-FROID</span><strong id="stat-composure">15</strong></div>
+        <div class="stat"><span>DISCRÉTION</span><strong id="stat-stealth">12</strong></div>
+        <div class="stat"><span>ALLURE</span><strong id="stat-poise">18</strong></div>
+      </div>
+      <div class="hud-actions">
+        <button id="btn-toggle-mode" class="btn-pill">⚡ Mode Luna (17-18 ans)</button>
+        <button id="btn-audio" class="btn-pill">🔊 Son</button>
+      </div>
+    </header>
+
+    <main id="stage">
+      <section id="story-view" class="view active">
+        <div id="scene-canvas-wrapper">
+          <canvas id="scene-canvas" width="1280" height="720"></canvas>
+          <div id="hotspots-layer"></div>
+        </div>
+
+        <div id="dialogue-panel">
+          <div id="speaker-name">NARRATEUR</div>
+          <p id="dialogue-text"></p>
+          <div id="scene-controls">
+            <div id="choices-box"></div>
+            <button id="btn-next" class="btn-primary">Continuer →</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="action-view" class="view">
+        <canvas id="action-canvas" width="1280" height="720"></canvas>
+        <div id="action-banner">Exploration & Combat — Joystick et actions tactiles</div>
+
+        <div id="touch-controls">
+          <div id="joystick-zone">
+            <div id="joystick-base">
+              <div id="joystick-stick"></div>
+            </div>
+          </div>
+          <div id="combat-buttons">
+            <button class="act-btn" data-action="jump">SAUT</button>
+            <button class="act-btn" data-action="punch">POING</button>
+            <button class="act-btn" data-action="kick">PIED</button>
+            <button class="act-btn blade" data-action="blade">LAME</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/save.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scenes.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
