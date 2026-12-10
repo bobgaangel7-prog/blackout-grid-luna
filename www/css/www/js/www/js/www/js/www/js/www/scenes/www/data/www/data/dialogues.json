@@ -1,0 +1,43 @@
+{
+  "flaque_intro": {
+    "speaker": "LUNA jack Adams",
+    "mood": "Troublée",
+    "lines": [
+      "L'eau froide reflète un ciel sans étoiles... Comme la nuit où tout a basculé.",
+      "Un éclat de verre pâle brille juste sous la surface."
+    ],
+    "choices": [
+      {
+        "text": "Ramasser l'éclat de miroir froid",
+        "item": {
+          "id": "glass_shard",
+          "name": "Éclat de miroir froid",
+          "desc": "Ramassé dans la flaque de la cour. Il renvoie un regard déterminé."
+        },
+        "lucidityDelta": 5
+      },
+      {
+        "text": "Reculer en silence",
+        "lucidityDelta": -5
+      }
+    ]
+  },
+  "grille_examine": {
+    "speaker": "LUNA",
+    "mood": "Déterminée",
+    "lines": [
+      "Le cadenas est rongé par la rouille, mais la ruelle derrière mène vers la ville basse.",
+      "Je ne resterai pas enfermée ici."
+    ],
+    "choices": [
+      {
+        "text": "Forcer le passage vers l'Acte II ANGEL (Quête d'un Refuge)",
+        "switchAct": 2
+      },
+      {
+        "text": "Rester encore un instant dans la cour",
+        "lucidityDelta": 0
+      }
+    ]
+  }
+}
