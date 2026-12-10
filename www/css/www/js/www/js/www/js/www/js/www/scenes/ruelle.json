@@ -1,0 +1,20 @@
+{
+  "id": "ruelle",
+  "title": "CHAPITRE I —ANGEL LA COUR & LA RUELLE",
+  "skyTop": "#090d16",
+  "skyBottom": "#172236",
+  "hotspots": [
+    {
+      "id": "flaque",
+      "label": "La flaque pâle",
+      "x": 0.45,
+      "dialogueId": "flaque_intro"
+    },
+    {
+      "id": "grille",
+      "label": "La grille rouillée",
+      "x": 0.83,
+      "dialogueId": "grille_examine"
+    }
+  ]
+}
