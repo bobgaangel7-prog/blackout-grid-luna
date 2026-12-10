@@ -1,0 +1,12 @@
+[
+  {
+    "id": "glass_shard",
+    "name": "Éclat de miroir froid",
+    "desc": "Ramassé dans la flaque de la cour. Il renvoie un regard déterminé."
+  },
+  {
+    "id": "rusty_key",
+    "name": "Clé tordue du portail",
+    "desc": "Ancienne clé en fer retrouvée près des racines."
+  }
+]
